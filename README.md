@@ -14,8 +14,10 @@ It runs on your own computer. The wallet's 24 words stay there and are never sen
 | `address` | Its own shielded address, to receive ZEC |
 | `history` | Recent payments in and out |
 | `pay` | Pay a ZECZO @name or a Zcash address, in ZEC or dollars, with an optional note |
+| `request_payment` | Ask to be paid: writes a standard Zcash payment link for this wallet, an amount and a note |
+| `pay_request` | Pay a payment request (a `zcash:` link or a ZECZO request link), under the same ceilings and checks |
 
-Try: "What's in my Agent Wallet?" · "Pay @maria $5" · "Show my last payments"
+Try: "What's in my Agent Wallet?" · "Pay @maria $5" · "Show my last payments" · "Make a payment request for $5" · "Pay this request: (paste it)"
 
 ## Set up
 
@@ -48,6 +50,8 @@ Then, on any system:
 - **Checks:** before paying, the tool asks zeczo.com whether the address is blocked and, for an @name, what the member's address is. If ZECZO can't be reached, nothing is sent.
 - **The key has no limits of its own.** Anyone who gets the 24 words can spend everything in that wallet. Keep little in it.
 - **Rewards:** off by default. Turn on "Share fees with my inviters" in ZECZO and the tool reports each payment (amount, fee, time, recipient address) so part of the fee goes to the members who invited you. Off, it reports nothing.
+- **Invitations:** off by default. Turn on "Let my agent invite and earn for me" in ZECZO and the tool adds your invite link, with the referral disclosure, to the private note of payments it sends to Zcash addresses (never to an @name), up to 20 a day. People it pays can see your @name. The tool tells ZECZO that an invitation was sent (the transaction and the time), not who was paid. Any reward is yours under ZECZO's usual rules.
+- **Payment requests:** read on this computer. Their details are not sent to ZECZO.
 - **Stop anytime:** in ZECZO, "Take it all back" returns the balance to your main wallet.
 - **Works with** agents that run on a computer and can add a local tool. It does not work with the Claude, ChatGPT, Gemini or Grok phone apps or websites; use an Agent vault in ZECZO for those.
 
